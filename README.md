@@ -4,7 +4,7 @@ Juego de aventuras por turnos hecho en JavaScript puro, que mezcla exploración 
 
 El objetivo es avanzar por el mapa, resolver encuentros (combate, eventos o casillas vacías), mejorar al personaje y sobrevivir el mayor tiempo posible.
 
-![Goblin](sprites/goblin.svg)
+<img src="sprites/goblin.svg" alt="Goblin" width="80" />
 
 ---
 
@@ -115,7 +115,7 @@ Ejemplos de habilidades en `game.js`:
 - `fireball`, `arcaneMissiles` (mago).
 - `punzadaPerversa`, `magiaFeérica`, etc. (habilidades de enemigos).
 
-![Imp](sprites/imp.svg)
+<img src="sprites/imp.svg" alt="Imp" width="80" />
 
 
 ### 6. Combate por turnos
