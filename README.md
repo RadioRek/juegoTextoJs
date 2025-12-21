@@ -211,7 +211,7 @@ Para equipar un arma/armadura nueva basta con instanciar `Arma` o `Armadura` y u
 
 ### 2. Crear nuevas habilidades
 
-Las habilidades usan la clase `Habilidad`:
+```
 
 ```js
 let golpeSagrado = new Habilidad({
