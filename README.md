@@ -373,7 +373,7 @@ mapa = [
 	[encuentroColision, encuentroColision, crearEncPasillo(), ...],
 	...
 ];
-``;
+```
 
 Para añadir tus nuevos encuentros:
 
