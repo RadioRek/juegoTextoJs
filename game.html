@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Juego!</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+
+<body>
+
+    <div class="mainDisplay">
+
+        <div id="menu">
+            <h4 id="textoMenu">Quieres tener una aventura?</h4>
+            <input id="nombreJugadorInput" type="text">
+
+            <select id="claseJugadorSelect">
+                <option value="guerrero">Guerrero</option>
+                <option value="mago">Mago</option>
+            </select>
+
+            <button id="botonJugar">
+                <span>¡Jugar!</span>
+            </button>
+        </div>
+
+
+        <fieldset id="fieldsetEncuentro">
+            <legend>Informacion</legend>
+
+            <div id="spriteEncuentro">
+            </div>
+
+            <span id="infoEncuentro"></span>
+        </fieldset>
+
+
+        <fieldset id="fieldsetJugador">
+            <legend>Jugador</legend>
+            <span id="nombreJugador"></span>
+            <span id="saludJugador"></span>
+            <span id="magiaJugador"></span>
+            <span id="fuerzaJugador"></span>
+            <span id="inteligenciaJugador"></span>
+            <span id="defensaJugador"></span>
+            <span id="nivelJugador"></span>
+            <span id="experienciaJugador"></span>
+        </fieldset>
+
+        <fieldset id="fieldsetMapa">
+            <legend>Mapa</legend>
+
+            <div id="mapa">
+
+            </div>
+        </fieldset>
+
+        <fieldset id="fieldsetEnemigo">
+            <legend>Enemigo</legend>
+            <span id="nombreEnemigo"></span>
+            <span id="saludEnemigo"></span>
+            <span id="magiaEnemigo"></span>
+            <span id="fuerzaEnemigo"></span>
+            <span id="defensaEnemigo"></span>
+            <span id="nivelEnemigo"></span>
+        </fieldset>
+
+        <fieldset id="fieldsetInventario">
+            <legend>Inventario</legend>
+
+            <div id="inventario">
+            </div>
+        </fieldset>
+
+        <fieldset id="fieldsetHabilidades">
+            <legend>Habilidades</legend>
+
+            <div id="habilidades">
+            </div>
+        </fieldset>
+
+
+        <fieldset id="fieldsetControles">
+            <legend id="leyendaControles">Controles</legend>
+
+            <div id="controlesBasicos">
+                <button class="btnsBasicos">Arriba</button>
+                <button class="btnsBasicos">Abajo</button>
+                <button class="btnsBasicos">Izquierda</button>
+                <button class="btnsBasicos">Derecha</button>
+                <button class="btnsBasicos">Abrir Inventario</button>
+            </div>
+
+            <div id="controlesInventario">
+                <button class="btnsInventario">Anterior</button>
+                <button class="btnsInventario">Siguiente</button>
+                <button class="btnsInventario">Examinar Item</button>
+                <button class="btnsInventario">Usar Item</button>
+                <button class="btnsInventario">Cerrar Inventario</button>
+            </div>
+
+            <div id="controlesHabilidades">
+                <button class="btnsHabilidades">Anterior</button>
+                <button class="btnsHabilidades">Siguiente</button>
+                <button class="btnsHabilidades">Examinar Habilidad</button>
+                <button class="btnsHabilidades">Usar Habilidad</button>
+                <button class="btnsHabilidades">Cerrar Habilidades</button>
+            </div>
+
+            <div id="controlesCombate">
+                <!-- botones combate -->
+                <button class="btnsCombate">Atacar</button>
+                <button class="btnsCombate">Habilidades</button>
+                <button class="btnsCombate">Inventario</button>
+                <button class="btnsCombate">Huir</button>
+            </div>
+
+            <div id="controlesEvento">
+                <!-- botones encuentro -->
+                <button class="btnsEvento">Investigar</button>
+                <button class="btnsEvento">Atacar</button>
+                <button class="btnsEvento">Ignorar</button>
+            </div>
+        </fieldset>
+
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
