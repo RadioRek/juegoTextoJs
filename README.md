@@ -415,3 +415,10 @@ Este proyecto no solo es un juego, también es un ejemplo de varios conceptos de
 
 En conjunto, el proyecto sirve como un buen ejemplo de cómo organizar un pequeño “motor” de juego por turnos con JavaScript puro, manteniendo la lógica extensible y relativamente desacoplada de la interfaz.
 
+---
+
+## Agradecimientos
+
+- Iconos/sprites obtenidos de The Noun Project:
+	- "Imp" y "Goblin" creados por parkjisun.
+	- Otros elementos creados por Hafiz Nur Lutfianto.
